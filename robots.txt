@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.leenders-itconsulting.nl/sitemap.xml
